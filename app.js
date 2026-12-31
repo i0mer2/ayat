@@ -1217,3 +1217,16 @@ if(preview){
     if(e.data.worksList&&mode==='role')$('.role-page').scrollTop=$('.role-works').offsetTop-4;
   });
 }
+
+if(!preview&&window.publishedContent)window.publishedContent.then(fresh=>{
+ if(!fresh||JSON.stringify(fresh)===JSON.stringify(site))return;
+ function update(){
+  if(!loading.hidden||$('.zoom')||tv.classList.contains('off')){setTimeout(update,800);return}
+  const start=!welcome.hidden;
+  site=window.PORTFOLIO=fresh;
+  init();
+  if(start)showStart();else render();
+  fitLabels();
+ }
+ update();
+});
