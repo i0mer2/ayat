@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#241e1b">
+  <title>آيات صادق | كاتبة وصانعة محتوى</title>
+  <meta name="description" content="معرض أعمال آيات صادق · كاتبة الإعلانات، كاتبة السكربت، صانعة المحتوى">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="آيات صادق | كاتبة وصانعة محتوى">
+  <meta property="og:description" content="معرض أعمال آيات صادق · كاتبة الإعلانات، كاتبة السكربت، صانعة المحتوى">
+  <link rel="icon" href="assets/pad.svg">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js"></script>
+  <script src="assets/audio/console.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="room" aria-hidden="true"></div>
+  <main class="tv" aria-label="تلفزيون الأعمال">
+    <div class="bezel">
+      <div class="glass">
+        <div class="screen">
+          <div class="art" aria-hidden="true"><div class="floor"></div></div>
+          <header class="hud inside">
+            <button class="identity" data-do="about" hidden><img src="assets/pad.svg" alt=""><span></span></button>
+            <div class="tools">
+              <button data-do="expand" aria-label="ملء الشاشة"></button>
+              <button data-do="audio" aria-label="تشغيل الموسيقى"></button>
+            </div>
+          </header>
+          <section class="welcome" aria-labelledby="welcome-name">
+            <div class="splash-art" aria-hidden="true"><img alt="" fetchpriority="high"></div>
+            <div class="splash-copy">
+              <div class="splash-logo" dir="ltr"><img alt=""><b dir="auto"></b></div>
+              <h2 id="welcome-name"></h2>
+              <p dir="auto"></p>
+              <button class="start-game" data-do="start" dir="ltr" aria-label="START — ابدأ"><i aria-hidden="true"></i>START</button>
+              <small>اضغط <kbd>Enter</kbd> <span>أو <i class="cross" role="img" aria-label="زر إكس"></i></span> للبدء</small>
+            </div>
+          </section>
+          <section class="loading" hidden aria-label="جارٍ التحميل">
+            <div class="load-icon"><img alt=""></div>
+            <b class="load-title" role="status" dir="auto"></b>
+            <div class="load-meter" dir="ltr">
+              <div class="load-track" role="progressbar" aria-label="جارٍ التحميل" aria-valuenow="0"><i></i></div>
+              <div aria-hidden="true"><span>LOADING...</span><b>0%</b></div>
+            </div>
+          </section>
+          <section class="selection" tabindex="-1" hidden>
+            <h1></h1>
+            <div class="stage">
+              <button class="arrow left" data-do="left" aria-label="الشخصية على اليسار"></button>
+              <div class="players"></div>
+              <button class="arrow right" data-do="right" aria-label="الشخصية على اليمين"></button>
+            </div>
+            <footer>
+              <div class="shortcuts">
+                <button class="shortcut" data-do="about"><i class="triangle"></i><span></span></button>
+                <button class="shortcut" data-do="achievements" hidden><i></i><span></span></button>
+              </div>
+              <button class="play" data-do="gallery"><i class="cross"></i><span></span></button>
+              <div class="shortcuts">
+                <button class="shortcut" data-do="clients" hidden><i></i><span></span></button>
+                <button class="shortcut" data-do="contact"><i aria-hidden="true"></i><span></span></button>
+              </div>
+            </footer>
+            <span class="sr" role="status" aria-live="polite"></span>
+          </section>
+          <section id="page" hidden tabindex="-1"></section>
+          <div class="phosphor" aria-hidden="true"></div>
+          <div class="signal" hidden aria-hidden="true"><canvas width="480" height="292"></canvas><b dir="ltr">CH 01</b></div>
+          <div class="reflection"></div>
+        </div>
+      </div>
+    </div>
+    <div class="deck" dir="ltr">
+      <div class="grill"></div>
+      <div class="ports" aria-hidden="true"><span class="wire-jack"></span><i></i><i></i><i></i></div>
+      <div class="maker" aria-hidden="true"></div>
+      <span class="led"></span><button class="power" data-do="power" aria-label="إطفاء الشاشة" title="إطفاء الشاشة"></button>
+      <div class="grill"></div>
+    </div>
+  </main>
+  <svg class="pad-wire" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs><path id="wire-line"/></defs>
+    <g fill="none" stroke-linecap="round">
+      <use href="#wire-line" stroke="#100906" stroke-opacity=".6" stroke-width="1.18em" class="wire-shadow"/>
+      <use href="#wire-line" stroke="#100e0f" stroke-width="1em"/>
+      <use href="#wire-line" stroke="#2b2726" stroke-width=".76em" style="transform:translateY(-.065em)"/>
+      <use href="#wire-line" stroke="#4b433e" stroke-width=".37em" style="transform:translate(-.08em,-.18em)"/>
+      <use href="#wire-line" stroke="#b6a28a" stroke-opacity=".65" stroke-width=".11em" style="transform:translate(-.1em,-.24em)"/>
+    </g>
+  </svg>
+  <div class="controller" dir="ltr" role="group" aria-label="يد التحكّم" hidden>
+    <img alt="" draggable="false">
+    <span class="wire-tip" aria-hidden="true"></span>
+    <span class="pad-name" aria-hidden="true"></span>
+    <button data-pad="left" title="يسار" aria-label="يسار"></button>
+    <button data-pad="right" title="يمين" aria-label="يمين"></button>
+    <button data-pad="up" title="أعلى" aria-label="أعلى"></button>
+    <button data-pad="down" title="أسفل" aria-label="أسفل"></button>
+    <button data-pad="about" title="من أنا" aria-label="من أنا"></button>
+    <button data-pad="contact" title="تواصل معي" aria-label="تواصل معي"></button>
+    <button data-pad="back" title="رجوع" aria-label="رجوع"></button>
+    <button data-pad="accept" title="اختيار" aria-label="اختيار"></button>
+    <button data-pad="audio" title="تشغيل الموسيقى" aria-label="تشغيل الموسيقى"></button>
+    <button data-pad="start" title="START" aria-label="START"></button>
+  </div>
+  <noscript>فعّل جافاسكريبت لعرض ملف الأعمال.</noscript>
+</body>
+</html>
